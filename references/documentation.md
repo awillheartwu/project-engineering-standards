@@ -106,10 +106,10 @@ README 的风格由**项目类型和主要读者的第一动作**决定，不按
 ## 当前校准
 
 - reYunPlex：README、AGENTS、docs 索引、架构、运维和流程说明职责较清楚，保持精简。
-- DiscordManager：README + ROADMAP，属于克制的小项目文档形态。
-- SceneVault：文档较多但主题不同；79 个 work 文件未入库，临时分析边界正确。优先检查 PROJECT_CONTEXT、ARCHITECTURE、DATA_MODEL、CAPTURE_WORKFLOW 是否重叠。
+- DiscordManager：README + ROADMAP 保持精简，受控发布接口契约与运行态保持一致。
+- SceneVault：文档较多但主题不同；临时分析统一放在未入库工作目录，边界正确。持续核对 PROJECT_CONTEXT、ARCHITECTURE、DATA_MODEL、CAPTURE_WORKFLOW 与 ROADMAP 的更新同步，开源仓内严禁出现私有站点名。
 - lirating：优先检查 REQUIREMENTS、DESIGN_PROPOSAL、IMPLEMENTATION_STATUS、ROADMAP 是否在回答同一个问题；用户指南、数据维护、CI、发布说明可以保留。
-- AVNDB：多份 account roadmap、execution plan 和一次性验收记录容易变成历史堆积；当前计划与历史验收分开，完成项移出 ROADMAP。
+- MonkeyDB（原 AVNDB）：核心文档已收敛至精简预算（README / AGENTS / ROADMAP / docs 专题），临时方案与交接稿统一隔离在忽略目录 `docs/work/`，完成项及时移出 ROADMAP。
 - gsg：文档较少，不需要为了统一规范扩充。
 
 这些判断会随项目变化；清理前重新检查引用和当前状态，不照抄旧结论。

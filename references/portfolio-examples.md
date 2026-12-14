@@ -5,7 +5,7 @@
 | 项目 | 四维画像 | 当前结论 | 关键证据 |
 | --- | --- | --- | --- |
 | **reYunPlex** | R2 / S1 / D1 / C0 | 高责任 + 低基础设施，保留 | 外部使用、单机 NAS、SQLite/本地数据；发布和恢复比数据库品牌更重要 |
-| **AVNDB** | R2 / S1 / D2 / C0 | 高责任 + 高基础设施，有业务证据 | 39 个数据模型、多用户投稿/审核、版本与审计、外部同步、AI 长任务；Postgres/Redis/BullMQ/worker 对应真实边界 |
+| **MonkeyDB（原 AVNDB）** | R2 / S1 / D2 / C0 | 高责任 + 高基础设施，有业务证据 | 45 个数据模型、多用户投稿/审核、版本与可读审计、外站同步、AI 长任务与跨端 PAT 集成；Postgres/Redis/BullMQ/worker 对应真实边界 |
 | **gsg** | R1 / S1 / D1 / C0（按当前配置） | 低实际使用 + 高基础设施，架构大于场景 | 注册关闭、单一 GitHub 用户；却有双仓库、Postgres/Redis、三组队列和 Bull Board。若转为多用户产品，重新评估 |
 | **lirating** | R2 / S1 / D1 / C0 | 高责任 + 低基础设施，保留 | 真实 QQ 群和插件分发；SQLite + 文件足够；重量在发布、重载、回滚和真实群验收 |
 | **DiscordManager** | R2 / S1 / D1 / C0 | 高责任 + 低基础设施，保留 | Discord 社区、24 小时 Bot；一个仓库/容器、JSON 状态、日志、锁和恢复；没有 Postgres/Redis/队列 |

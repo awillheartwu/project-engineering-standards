@@ -144,10 +144,10 @@
 ## 当前校准
 
 - reYunPlex：NAS 单机、SQLite 和媒体文件；重点是备份、Plex 路径权限、证书/反代和部署回滚。
-- AVNDB：Postgres、Redis、worker 和多用户内容；重点是数据库备份、队列积压、worker 内存、迁移回滚和密钥轮换。
-- lirating：SQLite、报告和 QQ 群数据；重点是群号/昵称隐私、报告保留、插件配置和真实群验收。
-- DiscordManager：JSON 状态、Discord 权限和 Bot Token；重点是状态备份、Token 轮换、单实例锁和 Discord 结构变更。
-- SceneVault：SQLite、用户截图、NAS 归档和 Windows 分发；重点是恢复演练、Windows 安装/升级、模型许可和 NAS 断线。
+- MonkeyDB（原 AVNDB）：Postgres、Redis、worker、多用户内容与窄权限外部集成 PAT；重点是数据库备份与恢复演练、队列积压、worker 内存、迁移回滚、作用域隔离与密钥轮换。
+- lirating：SQLite、报告、QQ 群数据及后续跨服务身份/评分对接；重点是群号/昵称隐私脱敏、外部调用令牌隔离、报告保留、插件配置和真实群验收。
+- DiscordManager：JSON 状态、内网受控发布 API、Discord 权限与 Bot Token；重点是状态备份、幂等防重、频道/角色白名单、Token 轮换与单实例锁。
+- SceneVault：SQLite、用户截图、NAS 归档、多环境外部连接器（系统凭据隔离）和 Windows 分发；重点是恢复演练、测试/生产环境隔离、Windows 安装/升级、模型许可和 NAS 断线。
 - gsg：Postgres/Redis 与自动部署；重点是生产凭据隔离、数据库迁移顺序和双仓库部署收敛。
 
 安全、备份和恢复是 D1/D2 项目的持续责任，不是版本收尾才想起来的一次性任务。
