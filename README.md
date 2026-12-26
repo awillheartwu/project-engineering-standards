@@ -59,7 +59,7 @@ AI 辅助开发很容易把“更多组件、更多测试、更多文档”当�
 - 项目索引：[portfolio.md](portfolio.md)。
 - 当前没有运行时、数据库、队列、构建或 CI；这是按交付形态裁剪的结果，不是缺失。
 - 已配置双远端：origin 为 Forgejo canonical，mirror 为 GitHub push-only；main 跟踪 origin/main。
-- 已安装到 ~/.codex/skills/project-engineering-standards；这是静态副本，规则更新后需要重新同步。
+- `~/.codex/skills/project-engineering-standards` 与 `~/.gemini/config/skills/project-engineering-standards` 均直接软链至本仓库，仓库即唯一真源，无需再同步静态副本。
 
 ## 维护
 
@@ -68,7 +68,7 @@ AI 辅助开发很容易把“更多组件、更多测试、更多文档”当�
 - 推送使用显式双远端：先 git push origin main，再 git push mirror main；两端用 git ls-remote 核对同一 SHA。
 - 注意：单独的 git push 只会推 origin，不会自动推 mirror；不要把它当成双远端完成。
 - 提交或推送前执行[隐私检查](references/operations.md#提交与推送前的隐私检查)；敏感信息进入过历史时，必须清除受污染历史并复查后再推送，不能只删当前文件。
-- 安装副本不会随仓库自动更新；修改 SKILL.md 或 references 后重新复制并校验 frontmatter/引用。
+- 修改 SKILL.md 或 references 后校验 frontmatter 与引用路径；跨机通过 `git pull --ff-only` 同步即可（两端 skill 目录均直接软链至仓库）。
 - 修改规则时同步检查 SKILL.md、相关 reference 和 README 的入口，避免同一事实多处漂移。
 - 新增文档前先搜索现有文档；优先更新、合并或链接。
 - 不把临时分析、任务总结或一次性报告放进仓库。
